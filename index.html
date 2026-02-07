@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="style.css">
+   <script src="script.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List App</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="app-header">
+            <div class="logo">
+                <i class="fas fa-tasks"></i>
+                <h1>To-Do List</h1>
+            </div>
+            <p class="subtitle">Memudahkan Pekerjaan Anda!</p>
+        </header>
+
+        <div class="main-content">
+            <section class="input-section card">
+                <h2><i class="fas fa-plus-circle"></i> Add New Task</h2>
+                <form id="todo-form">
+                    <div class="form-group">
+                        <label for="todo-input"><i class="fas fa-edit"></i> Task Description</label>
+                        <input type="text" id="todo-input" placeholder="What needs to be done?" maxlength="100">
+                        <div class="error-message" id="task-error"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="date-input"><i class="fas fa-calendar-alt"></i> Due Date</label>
+                        <input type="date" id="date-input">
+                        <div class="error-message" id="date-error"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="priority-input"><i class="fas fa-flag"></i> Priority</label>
+                        <select id="priority-input">
+                            <option value="low">Low</option>
+                            <option value="medium" selected>Medium</option>
+                            <option value="high">High</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit" id="add-btn" class="btn-primary">
+                        <i class="fas fa-plus"></i> Add Task
+                    </button>
+                </form>
+            </section>
+
+            <section class="filter-section card">
+                <h2><i class="fas fa-filter"></i> Filter Tasks</h2>
+                <div class="filter-controls">
+                    <div class="filter-group">
+                        <label for="filter-date">Filter by Date:</label>
+                        <select id="filter-date">
+                            <option value="all">All Dates</option>
+                            <option value="today">Today</option>
+                            <option value="tomorrow">Tomorrow</option>
+                            <option value="week">This Week</option>
+                            <option value="future">Future</option>
+                            <option value="past">Past</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="filter-priority">Filter by Priority:</label>
+                        <select id="filter-priority">
+                            <option value="all">All Priorities</option>
+                            <option value="high">High</option>
+                            <option value="medium">Medium</option>
+                            <option value="low">Low</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="filter-status">Filter by Status:</label>
+                        <select id="filter-status">
+                            <option value="all">All Tasks</option>
+                            <option value="pending">Pending</option>
+                            <option value="completed">Completed</option>
+                        </select>
+                    </div>
+                    
+                    <button id="clear-filters" class="btn-secondary">
+                        <i class="fas fa-times"></i> Clear Filters
+                    </button>
+                </div>
+            </section>
+
+            <section class="list-section card">
+                <div class="list-header">
+                    <h2><i class="fas fa-list"></i> Your Tasks</h2>
+                    <div class="stats">
+                        <span id="task-count">0 tasks</span>
+                        <span id="completed-count">0 completed</span>
+                    </div>
+                </div>
+                
+                <div class="empty-state" id="empty-state">
+                    <i class="fas fa-clipboard-list"></i>
+                    <h3>No tasks yet</h3>
+                    <p>Add your first task using the form above!</p>
+                </div>
+                
+                <div class="todo-list" id="todo-list">
+                    <!-- To-do items will be dynamically added here -->
+                </div>
+            </section>
+        </div>
+
+        <footer class="app-footer">
+            <p>Naufal Andika Syarif Udi &copy; <span id="current-year"></span> |  Training</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+</body>
+</html>
